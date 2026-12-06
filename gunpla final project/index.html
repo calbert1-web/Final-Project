@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="A beginner-friendly guide to Gundam Gunpla model building, including kit grades, tools, building steps, and model inspiration.">
+    <meta name="keywords" content="Gundam, Gunpla, model kits, model building, beginner guide">
+    <meta name="author" content="Camron Albert">
+    <title>Gunpla Workshop | A Beginner's Guide to Gundam Model Building</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark site-nav sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#home">GUNPLA<span> WORKSHOP</span></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+                aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#grades">Kit Grades</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#tools">Tools</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#guide">Building Guide</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Home / Hero -->
+        <header id="home" class="hero-section">
+            <div class="container">
+                <div class="row align-items-center g-5">
+                    <div class="col-lg-6">
+                        <p class="eyebrow">YOUR FIRST STEP INTO THE HOBBY</p>
+                        <h1>Build. Customize. <span>Display.</span></h1>
+                        <p class="lead mt-3">Welcome to the Gunpla Workshop, a simple guide to building your own Gundam model kits. Learn about kit grades, basic tools, and the steps that turn plastic pieces into your own mobile suit.</p>
+                        <a class="btn btn-danger btn-lg mt-3" href="#guide">Start Building</a>
+                        <a class="btn btn-outline-light btn-lg mt-3 ms-sm-2" href="#grades">Explore Kit Grades</a>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="hero-image-wrap">
+                            <img class="img-fluid hero-image"
+                                src="images/rx-78-gundam.webp"
+                                alt="Assembled RX-78-2 Gundam model kit holding its beam rifle and shield">
+                            <div class="image-label">RX-78-2 / CLASSIC GUNDAM</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Intro -->
+        <section class="section-padding bg-white">
+            <div class="container">
+                <div class="row align-items-center g-4">
+                    <div class="col-lg-7">
+                        <p class="eyebrow">WHAT IS GUNPLA?</p>
+                        <h2>A hobby built one piece at a time.</h2>
+                        <p>Gunpla is short for <strong>Gundam plastic models</strong>. These kits come with plastic parts that you cut from frames, fit together, and pose. Most beginner kits do not require glue or paint, so you can get started with just a few basic tools.</p>
+                        <p>Building Gunpla is a fun way to practice patience, follow instructions, and create something you can display. You can keep a kit looking straight out of the box or add your own details later.</p>
+                    </div>
+                    <div class="col-lg-5">
+                        <div class="fact-panel">
+                            <span class="fact-number">01</span>
+                            <h3>Choose a kit</h3>
+                            <p>Start with a grade that matches your experience and budget.</p>
+                            <hr>
+                            <span class="fact-number">02</span>
+                            <h3>Build at your pace</h3>
+                            <p>Follow the manual and work on one section at a time.</p>
+                            <hr>
+                            <span class="fact-number">03</span>
+                            <h3>Make it yours</h3>
+                            <p>Pose, display, and customize your finished model.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Grades -->
+        <section id="grades" class="section-padding section-dark">
+            <div class="container">
+                <div class="section-heading text-center">
+                    <p class="eyebrow">FIND YOUR STARTING POINT</p>
+                    <h2>Gunpla Kit Grades</h2>
+                    <p class="section-intro">Gunpla kits come in different sizes and levels of detail. Here are five common grades.</p>
+                </div>
+                <div class="row g-4 mt-2">
+                    <div class="col-sm-6 col-lg">
+                        <article class="card grade-card h-100">
+                            <div class="grade-top">EG</div>
+                            <div class="card-body">
+                                <h3 class="h5">Entry Grade</h3>
+                                <p class="card-text">A simple kit with fewer parts. A great choice for someone building their first model.</p>
+                                <span class="badge text-bg-success">Beginner</span>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-sm-6 col-lg">
+                        <article class="card grade-card h-100">
+                            <div class="grade-top">HG</div>
+                            <div class="card-body">
+                                <h3 class="h5">High Grade</h3>
+                                <p class="card-text">Usually 1/144 scale. Offers lots of variety while staying fairly affordable.</p>
+                                <span class="badge text-bg-success">Beginner</span>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-sm-6 col-lg">
+                        <article class="card grade-card h-100">
+                            <div class="grade-top">RG</div>
+                            <div class="card-body">
+                                <h3 class="h5">Real Grade</h3>
+                                <p class="card-text">Small 1/144 kits with extra detail and more complex construction.</p>
+                                <span class="badge text-bg-warning">Intermediate</span>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-sm-6 col-lg">
+                        <article class="card grade-card h-100">
+                            <div class="grade-top">MG</div>
+                            <div class="card-body">
+                                <h3 class="h5">Master Grade</h3>
+                                <p class="card-text">Larger 1/100 kits with detailed inner frames and more building steps.</p>
+                                <span class="badge text-bg-warning">Intermediate</span>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-sm-6 col-lg">
+                        <article class="card grade-card h-100">
+                            <div class="grade-top">PG</div>
+                            <div class="card-body">
+                                <h3 class="h5">Perfect Grade</h3>
+                                <p class="card-text">Large 1/60 kits with a high level of detail and many parts.</p>
+                                <span class="badge text-bg-danger">Advanced</span>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+                <div class="alert grade-alert mt-4 mb-0" role="note">
+                    <strong>Beginner tip:</strong> Entry Grade or High Grade is usually a comfortable place to start. Always check the box for the recommended age and difficulty.
+                </div>
+            </div>
+        </section>
+
+        <!-- Tools -->
+        <section id="tools" class="section-padding bg-white">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="eyebrow">GET YOUR WORKSPACE READY</p>
+                    <h2>Basic Tools & Supplies</h2>
+                    <p class="section-intro">You do not need a huge collection of equipment to begin. These simple tools can help make building easier.</p>
+                </div>
+                <div class="row g-4 mt-2">
+                    <div class="col-md-6 col-lg-3">
+                        <div class="tool-card h-100">
+                            <div class="tool-icon" aria-hidden="true">✂</div>
+                            <h3>Nippers</h3>
+                            <p>Small model clippers used to remove plastic parts from the runner frames.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-3">
+                        <div class="tool-card h-100">
+                            <div class="tool-icon" aria-hidden="true">▱</div>
+                            <h3>Hobby Knife</h3>
+                            <p>Can carefully clean up small plastic nubs. Use with adult supervision when appropriate.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-3">
+                        <div class="tool-card h-100">
+                            <div class="tool-icon" aria-hidden="true">▤</div>
+                            <h3>Building Mat</h3>
+                            <p>Protects your desk and gives you a clear, organized place to work.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-3">
+                        <div class="tool-card h-100">
+                            <div class="tool-icon" aria-hidden="true">▧</div>
+                            <h3>Storage Tray</h3>
+                            <p>Keeps small parts organized so they do not get lost while you build.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="row g-4 align-items-center mt-4">
+                    <div class="col-lg-6">
+                        <img class="img-fluid rounded-4 shadow-sm" src="images/Gunpla_model_sprues.JPG"
+                            alt="Plastic Gunpla model parts still attached to their runner frames">
+                    </div>
+                    <div class="col-lg-6">
+                        <h3 class="h4">Know your runners</h3>
+                        <p>The plastic frames that hold the model pieces are called <strong>runners</strong>. Each runner is usually marked with a letter or number. The instruction manual tells you which runner and part to use for each step.</p>
+                        <p class="mb-0">Before cutting anything, take a moment to identify the correct part. This small habit can prevent mistakes and missing pieces.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Guide -->
+        <section id="guide" class="section-padding guide-section">
+            <div class="container">
+                <div class="section-heading text-center">
+                    <p class="eyebrow">YOUR FIRST BUILD</p>
+                    <h2>Basic Building Guide</h2>
+                    <p class="section-intro">Take your time and follow the manual. These are the basic steps for most snap-fit Gunpla kits.</p>
+                </div>
+                <div class="row g-4 mt-3">
+                    <div class="col-md-6 col-lg-3">
+                        <div class="step-card">
+                            <span class="step-number">1</span>
+                            <h3>Prepare</h3>
+                            <p>Open the box, check the parts, and set up a clean workspace.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-3">
+                        <div class="step-card">
+                            <span class="step-number">2</span>
+                            <h3>Find the part</h3>
+                            <p>Use the instruction manual to find the correct runner and part number.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-3">
+                        <div class="step-card">
+                            <span class="step-number">3</span>
+                            <h3>Cut and assemble</h3>
+                            <p>Carefully clip the piece and press it into place as shown in the manual.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-3">
+                        <div class="step-card">
+                            <span class="step-number">4</span>
+                            <h3>Finish and pose</h3>
+                            <p>Check your work, attach accessories, and find a pose for your model.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion build-accordion mt-5" id="buildTips">
+                    <div class="accordion-item">
+                        <h3 class="accordion-header">
+                            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#tipOne" aria-expanded="true" aria-controls="tipOne">
+                                What should I do if a part does not fit?
+                            </button>
+                        </h3>
+                        <div id="tipOne" class="accordion-collapse collapse show" data-bs-parent="#buildTips">
+                            <div class="accordion-body">Stop and check the instructions. Make sure you have the correct part and that it is facing the right direction. Do not force pieces together.</div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h3 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#tipTwo" aria-expanded="false" aria-controls="tipTwo">
+                                Do I need paint or glue?
+                            </button>
+                        </h3>
+                        <div id="tipTwo" class="accordion-collapse collapse" data-bs-parent="#buildTips">
+                            <div class="accordion-body">Most modern beginner Gunpla kits are designed to snap together without glue. Paint is optional and can be explored after you become comfortable with building.</div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h3 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#tipThree" aria-expanded="false" aria-controls="tipThree">
+                                How long does a kit take?
+                            </button>
+                        </h3>
+                        <div id="tipThree" class="accordion-collapse collapse" data-bs-parent="#buildTips">
+                            <div class="accordion-body">It depends on the kit and your experience. A small beginner kit may take a few hours, while a larger detailed kit can take much longer. It also depends on if you are painting the kit. There is no need to rush.</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery -->
+        <section id="gallery" class="section-padding bg-white">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="eyebrow">MODEL INSPIRATION</p>
+                    <h2>Inside the Building Process</h2>
+                    <p class="section-intro">Gunpla building starts with individual plastic pieces and becomes a finished model through careful assembly.</p>
+                </div>
+                <div class="row g-4 mt-2">
+                    <div class="col-md-6 col-lg-4">
+                        <figure class="gallery-card h-100">
+                            <img src="images/Gunpla_model_packed.JPG" class="img-fluid"
+                                alt="Gunpla model kit parts packaged in their original box">
+                            <figcaption><h3>Start with the kit</h3><p>Check the box contents before beginning.</p></figcaption>
+                        </figure>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <figure class="gallery-card h-100">
+                            <img src="images/Gunpla_plastic_parts.JPG" class="img-fluid"
+                                alt="A collection of unassembled Gunpla plastic model pieces">
+                            <figcaption><h3>Sort the pieces</h3><p>Keep runners and small parts organized.</p></figcaption>
+                        </figure>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <figure class="gallery-card h-100">
+                            <img src="images/Gunpla_decal_sheet.JPG" class="img-fluid"
+                                alt="A sheet of small decals used to add details to a Gunpla model">
+                            <figcaption><h3>Add the details</h3><p>Decals can give a finished model extra character.</p></figcaption>
+                        </figure>
+                    </div>
+                </div>
+                <div class="gallery-note mt-4">
+                    <h3 class="h5">Share your own build</h3>
+                    <p class="mb-0">After you finish a kit, take a picture of your model and add it to this gallery. </p>
+                <div class="container mt-5">
+
+                <div class="gallery-note">
+                    <h3>Add Your Own Gunpla Pictures</h3>
+
+                    <p>Select pictures of your completed Gundam builds!</p>
+
+                    <input type="file"
+                           id="imageUpload"
+                           class="form-control"
+                           accept="image/*"
+                           multiple>
+
+                    <div id="newGallery" class="row g-4 mt-3">
+                    </div>
+                </div>
+            </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="row g-3 align-items-center">
+                <div class="col-md-7">
+                    <a class="footer-brand" href="#home">GUNPLA WORKSHOP</a>
+                    <p class="mb-0">A beginner's guide to the hobby of Gundam model building.</p>
+                </div>
+                <div class="col-md-5 text-md-end">
+                    <a href="#home">Back to top ↑</a>
+                    <p class="small mb-0 mt-2">Student project. Gundam and Gunpla are trademarks of their respective owners.</p>
+                </div>
+            </div>
+            <hr>
+            <p class="small mb-0">Image credits: Bandai / Premium Bandai product image; Gravis, Wikimedia Commons, CC BY-SA 4.0.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+
+    // Get the upload button and gallery
+    let imageUpload = document.getElementById("imageUpload");
+    let newGallery = document.getElementById("newGallery");
+
+    // Check when someone selects pictures
+    imageUpload.addEventListener("change", function() {
+
+        // Get the selected pictures
+        let files = imageUpload.files;
+
+        // Go through each picture
+        for (let i = 0; i < files.length; i++) {
+
+            let file = files[i];
+
+            // Only allow image files
+            if (!file.type.startsWith("image/")) {
+                continue;
+            }
+
+            // Create a new gallery column
+            let column = document.createElement("div");
+            column.className = "col-md-6 col-lg-4";
+
+            // Create the image
+            let image = document.createElement("img");
+            image.src = URL.createObjectURL(file);
+            image.alt = "Uploaded Gunpla model";
+            image.className = "img-fluid rounded";
+
+            // Create a caption
+            let caption = document.createElement("h3");
+            caption.className = "h5 mt-3";
+            caption.textContent = file.name;
+
+            // Add everything to the gallery
+            column.appendChild(image);
+            column.appendChild(caption);
+
+            newGallery.appendChild(column);
+        }
+
+    });
+
+</script>
+</body>
+</html>
